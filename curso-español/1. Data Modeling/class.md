@@ -1,14 +1,14 @@
 # Data Modeling
 
-1. Equivalencia de Modelos: SQL vs. MongoDB#
+1. Equivalencia de Modelos: SQL vs. MongoDB
 
-![alt text](https://file%2B.vscode-resource.vscode-cdn.net/c%3A/Users/elliot.gandarilla/Documents/MongoDB/curso-espa%C3%B1ol/assets/Data%20Modeling/image.png)
+![alt text](./image.png)
 
 Si bien existen equivalencias entre los modelos de datos en SQL y MongoDB, es importante entender que MongoDB utiliza un enfoque basado en documentos, a comparación de las row (filas) tradicionales en SQL, lo que permite una mayor flexibilidad y escalabilidad en comparación con las bases de datos relacionales tradicionales, principalmente en la forma en que se estructuran y almacenan los datos, permitiendo embeber documentos dentro de otros documentos y evitando la necesidad de uniones complejas.
 
 ## Conceptos de diseño del modelo de datos en MongoDB
 
-![alt text](https://file%2B.vscode-resource.vscode-cdn.net/c%3A/Users/elliot.gandarilla/Documents/MongoDB/curso-espa%C3%B1ol/assets/Data%20Modeling/image-1.png)
+![alt text](./image-1.png)
 
 - `Embedding:` Consiste en incluir documentos dentro de otros documentos, lo que permite almacenar datos relacionados juntos y reducir la necesidad de uniones.
 - `Arrays:` Permite almacenar múltiples valores dentro de un solo campo, facilitando la representación de relaciones uno a muchos dentro de un documento.
@@ -16,17 +16,17 @@ Si bien existen equivalencias entre los modelos de datos en SQL y MongoDB, es im
 
 ## Esquema de validación opcional en MongoDB
 
-![alt text](https://file%2B.vscode-resource.vscode-cdn.net/c%3A/Users/elliot.gandarilla/Documents/MongoDB/curso-espa%C3%B1ol/assets/Data%20Modeling/image-2.png)
+![alt text](./image-2.png)
 
 MongoDB permite definir esquemas de validación opcionales para las colecciones, lo que ayuda a garantizar que los documentos cumplan con ciertas reglas y estructuras sin imponer un esquema rígido. Esto proporciona un equilibrio entre flexibilidad y consistencia en el modelado de datos.
 
 ## Referencia como medio para normalizar
 
-![alt text](https://file%2B.vscode-resource.vscode-cdn.net/c%3A/Users/elliot.gandarilla/Documents/MongoDB/curso-espa%C3%B1ol/assets/Data%20Modeling/image-3.png)
+![alt text](./image-3.png)
 
 ## Metodología de Modelado de Datos en MongoDB
 
-![alt text](https://file%2B.vscode-resource.vscode-cdn.net/c%3A/Users/elliot.gandarilla/Documents/MongoDB/curso-espa%C3%B1ol/assets/Data%20Modeling/image-4.png)
+![alt text](./image-4.png)
 
 Esta metodología define un flujo secuencial en 4 etapas para diseñar esquemas eficientes en bases de datos NoSQL:
 
@@ -59,7 +59,7 @@ Propiedades individuales que describen las características de una entidad.
 1.- Requerimientos funcionales
 
 Se refieren a las funcionalidades que el sistema debe cumplir desde la perspectiva del usuario.  
-![alt text](https://file%2B.vscode-resource.vscode-cdn.net/c%3A/Users/elliot.gandarilla/Documents/MongoDB/curso-espa%C3%B1ol/assets/Data%20Modeling/image-5.png)
+![alt text](./image-5.png)
 
 2.- Definir las entidades con sus atributos
 
@@ -71,11 +71,11 @@ Solo pensar en los atributos, no es necesario pensar en tipos de datos por el mo
 
 3.- Identificar campos comunes y polimórficos entre las entidades.
 
-![alt text](https://file%2B.vscode-resource.vscode-cdn.net/c%3A/Users/elliot.gandarilla/Documents/MongoDB/curso-espa%C3%B1ol/assets/Data%20Modeling/image-7.png)
+![alt text](./image-7.png)
 
 4.- Resultado final de las entidades
 
-![alt text](https://file%2B.vscode-resource.vscode-cdn.net/c%3A/Users/elliot.gandarilla/Documents/MongoDB/curso-espa%C3%B1ol/assets/Data%20Modeling/image-9.png)
+![alt text](./image-9.png)
 
 > Los datos a los que se accede conjuntamente deben almacenarse juntos  
 >  $\downarrow$ $\newline$

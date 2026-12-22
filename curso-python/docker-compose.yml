@@ -1,0 +1,8 @@
+services:
+  pymongo:
+    build: .
+    container_name: pymongo_app
+    volumes:
+      - .:/usr/src/app
+    command: tail -f /dev/null
+    restart: always
